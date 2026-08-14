@@ -73,8 +73,13 @@ E-Commerce-Orders-Analysis/
 │
 ├── notebook/
 │   └── E-Commerce Analysis.ipynb
-│
-├── report/
-│   └── ecommerce_analysis_report.pdf
+
+💡 Business Value
+This project demonstrates how raw e-commerce transaction data can be transformed into actionable business insights using Python-based data cleaning, feature engineering, exploratory analysis, and visualization.
+
+👤 Author
+Jeevan S J
+Data Analyst | Data Science |Python | SQL | Power BI | Excel | Tableau | Machine Learning | AI-ML | Business Intelligence
+
 │
 └── README.md
